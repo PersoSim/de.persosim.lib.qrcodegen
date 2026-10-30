@@ -4,7 +4,7 @@ Automatic-Module-Name: de.persosim.lib.qrcodegen
 Bundle-Name: PersoSim Lib QR-Code generator
 Bundle-SymbolicName: de.persosim.lib.qrcodegen
 Bundle-Vendor: secunet Security Networks AG
-Bundle-Version: 1.7.1.qualifier
+Bundle-Version: 1.8.0.qualifier
 Export-Package: 
  io.nayuki.qrcodegen
 Bundle-ClassPath: lib/qrcodegen-1.8.0.jar
